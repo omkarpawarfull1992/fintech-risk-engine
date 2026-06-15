@@ -1,0 +1,8 @@
+config/secrets.py
+.env
+database/*.db
+__pycache__/
+*.pyc
+.DS_Store
+logs/
+.ipynb_checkpoints/
